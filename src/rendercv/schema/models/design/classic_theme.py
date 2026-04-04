@@ -78,6 +78,12 @@ class Colors(BaseModelWithoutExtraKeys):
         + " The default value is `rgb(0, 79, 144)`.",
         examples=color_common_examples,
     )
+    postnominals: Color = pydantic.Field(
+        default=Color("rgb(0, 79, 144)"),
+        description=color_common_description
+        + " The default value is `rgb(0, 79, 144)`.",
+        examples=color_common_examples,
+    )
     headline: Color = pydantic.Field(
         default=Color("rgb(0, 79, 144)"),
         description=color_common_description
@@ -135,6 +141,13 @@ class FontFamily(BaseModelWithoutExtraKeys):
             "The font family for the name. The default value is `Source Sans 3`."
         ),
     )
+    postnominals: FontFamilyType = pydantic.Field(
+        default="Source Sans 3",
+        description=(
+            "The font family for post-nominal letters. The default value is"
+            " `Source Sans 3`."
+        ),
+    )
     headline: FontFamilyType = pydantic.Field(
         default="Source Sans 3",
         description=(
@@ -164,6 +177,12 @@ class FontSize(BaseModelWithoutExtraKeys):
         default="30pt",
         description="The font size for the name. The default value is `30pt`.",
     )
+    postnominals: TypstDimension = pydantic.Field(
+        default="9pt",
+        description=(
+            "The font size for post-nominal letters. The default value is `9pt`."
+        ),
+    )
     headline: TypstDimension = pydantic.Field(
         default="10pt",
         description="The font size for the headline. The default value is `10pt`.",
@@ -183,6 +202,13 @@ class SmallCaps(BaseModelWithoutExtraKeys):
         default=False,
         description=(
             "Whether to use small caps for the name. The default value is `false`."
+        ),
+    )
+    postnominals: bool = pydantic.Field(
+        default=True,
+        description=(
+            "Whether to use small caps for post-nominal letters. The default value is"
+            " `true`."
         ),
     )
     headline: bool = pydantic.Field(
@@ -210,6 +236,12 @@ class Bold(BaseModelWithoutExtraKeys):
     name: bool = pydantic.Field(
         default=True,
         description="Whether to make the name bold. The default value is `true`.",
+    )
+    postnominals: bool = pydantic.Field(
+        default=False,
+        description=(
+            "Whether to make post-nominal letters bold. The default value is `false`."
+        ),
     )
     headline: bool = pydantic.Field(
         default=False,
@@ -296,6 +328,7 @@ class Typography(BaseModelWithoutExtraKeys):
             return FontFamily(
                 body=font_family,
                 name=font_family,
+                postnominals=font_family,
                 headline=font_family,
                 connections=font_family,
                 section_titles=font_family,
@@ -405,6 +438,19 @@ class Header(BaseModelWithoutExtraKeys):
         description="Space below your name. "
         + length_common_description
         + " The default value is `0.7cm`.",
+    )
+    space_below_postnominals: TypstDimension = pydantic.Field(
+        default="0.3cm",
+        description="Space below post-nominal letters. "
+        + length_common_description
+        + " The default value is `0.3cm`.",
+    )
+    postnominals_separator: str = pydantic.Field(
+        default=" · ",
+        description=(
+            "Character(s) to separate post-nominal items (e.g., ' · ' or ', ')."
+            " The default value is `' · '`."
+        ),
     )
     space_below_headline: TypstDimension = pydantic.Field(
         default="0.7cm",

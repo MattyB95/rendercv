@@ -24,7 +24,7 @@
 {% endif %}
 
 {% if cv.postnominals %}
-  #headline([{{ cv.postnominals | join(", ") }}])
+  #postnominals([{{ cv.postnominals | join(design.header.postnominals_separator) }}])
 
 {% endif %}
 {% if cv.headline %}

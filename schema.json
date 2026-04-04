@@ -3928,6 +3928,12 @@
           "title": "Name",
           "type": "boolean"
         },
+        "postnominals": {
+          "default": false,
+          "description": "Whether to make post-nominal letters bold. The default value is `false`.",
+          "title": "Postnominals",
+          "type": "boolean"
+        },
         "headline": {
           "default": false,
           "description": "Whether to make the headline bold. The default value is `false`.",
@@ -3957,6 +3963,12 @@
           "default": true,
           "description": "Whether to make the name bold. The default value is `true`.",
           "title": "Name",
+          "type": "boolean"
+        },
+        "postnominals": {
+          "default": false,
+          "description": "Whether to make post-nominal letters bold. The default value is `false`.",
+          "title": "Postnominals",
           "type": "boolean"
         },
         "headline": {
@@ -3990,6 +4002,12 @@
           "title": "Name",
           "type": "boolean"
         },
+        "postnominals": {
+          "default": false,
+          "description": "Whether to make post-nominal letters bold. The default value is `false`.",
+          "title": "Postnominals",
+          "type": "boolean"
+        },
         "headline": {
           "default": false,
           "description": "Whether to make the headline bold. The default value is `false`.",
@@ -4019,6 +4037,12 @@
           "default": false,
           "description": "Whether to make the name bold. The default value is `true`.",
           "title": "Name",
+          "type": "boolean"
+        },
+        "postnominals": {
+          "default": false,
+          "description": "Whether to make post-nominal letters bold. The default value is `false`.",
+          "title": "Postnominals",
           "type": "boolean"
         },
         "headline": {
@@ -4052,6 +4076,12 @@
           "title": "Name",
           "type": "boolean"
         },
+        "postnominals": {
+          "default": false,
+          "description": "Whether to make post-nominal letters bold. The default value is `false`.",
+          "title": "Postnominals",
+          "type": "boolean"
+        },
         "headline": {
           "default": false,
           "description": "Whether to make the headline bold. The default value is `false`.",
@@ -4083,6 +4113,12 @@
           "title": "Name",
           "type": "boolean"
         },
+        "postnominals": {
+          "default": false,
+          "description": "Whether to make post-nominal letters bold. The default value is `false`.",
+          "title": "Postnominals",
+          "type": "boolean"
+        },
         "headline": {
           "default": false,
           "description": "Whether to make the headline bold. The default value is `false`.",
@@ -4112,6 +4148,12 @@
           "default": true,
           "description": "Whether to make the name bold. The default value is `true`.",
           "title": "Name",
+          "type": "boolean"
+        },
+        "postnominals": {
+          "default": false,
+          "description": "Whether to make post-nominal letters bold. The default value is `false`.",
+          "title": "Postnominals",
           "type": "boolean"
         },
         "headline": {
@@ -4163,6 +4205,19 @@
           ],
           "format": "color",
           "title": "Name",
+          "type": "string"
+        },
+        "postnominals": {
+          "default": "rgb(0, 79, 144)",
+          "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(0, 79, 144)`.",
+          "examples": [
+            "Black",
+            "7fffd4",
+            "rgb(0,79,144)",
+            "hsl(270, 60%, 70%)"
+          ],
+          "format": "color",
+          "title": "Postnominals",
           "type": "string"
         },
         "headline": {
@@ -4264,6 +4319,13 @@
           "title": "Name",
           "type": "string"
         },
+        "postnominals": {
+          "default": "rgb(90, 60, 55)",
+          "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(90, 60, 55)`.",
+          "format": "color",
+          "title": "Postnominals",
+          "type": "string"
+        },
         "headline": {
           "default": "rgb(90, 60, 55)",
           "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(90, 60, 55)`.",
@@ -4331,6 +4393,13 @@
           "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(0,0,0)`.",
           "format": "color",
           "title": "Name",
+          "type": "string"
+        },
+        "postnominals": {
+          "default": "rgb(0,0,0)",
+          "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(0,0,0)`.",
+          "format": "color",
+          "title": "Postnominals",
           "type": "string"
         },
         "headline": {
@@ -4414,6 +4483,13 @@
           "title": "Name",
           "type": "string"
         },
+        "postnominals": {
+          "default": "rgb(0,0,0)",
+          "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(0,0,0)`.",
+          "format": "color",
+          "title": "Postnominals",
+          "type": "string"
+        },
         "headline": {
           "default": "rgb(0,0,0)",
           "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(0,0,0)`.",
@@ -4495,6 +4571,13 @@
           "title": "Name",
           "type": "string"
         },
+        "postnominals": {
+          "default": "rgb(42, 24, 82)",
+          "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(42, 24, 82)`.",
+          "format": "color",
+          "title": "Postnominals",
+          "type": "string"
+        },
         "headline": {
           "default": "rgb(42, 24, 82)",
           "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(42, 24, 82)`.",
@@ -4564,6 +4647,13 @@
           "title": "Name",
           "type": "string"
         },
+        "postnominals": {
+          "default": "rgb(0, 80, 72)",
+          "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(0, 80, 72)`.",
+          "format": "color",
+          "title": "Postnominals",
+          "type": "string"
+        },
         "headline": {
           "default": "rgb(0, 80, 72)",
           "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(0, 80, 72)`.",
@@ -4631,6 +4721,13 @@
           "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(0,0,0)`.",
           "format": "color",
           "title": "Name",
+          "type": "string"
+        },
+        "postnominals": {
+          "default": "rgb(0,0,0)",
+          "description": "The color can be specified either with their name (https://www.w3.org/TR/SVG11/types.html#ColorKeywords), hexadecimal value, RGB value, or HSL value. The default value is `rgb(0,0,0)`.",
+          "format": "color",
+          "title": "Postnominals",
           "type": "string"
         },
         "headline": {
@@ -5873,6 +5970,11 @@
           "default": "Source Sans 3",
           "description": "The font family for the name. The default value is `Source Sans 3`."
         },
+        "postnominals": {
+          "$ref": "#/$defs/rendercv__schema__models__design__font_family__FontFamily",
+          "default": "Source Sans 3",
+          "description": "The font family for post-nominal letters. The default value is `Source Sans 3`."
+        },
         "headline": {
           "$ref": "#/$defs/rendercv__schema__models__design__font_family__FontFamily",
           "default": "Source Sans 3",
@@ -5904,6 +6006,11 @@
           "$ref": "#/$defs/TypstDimension",
           "default": "30pt",
           "description": "The font size for the name. The default value is `30pt`."
+        },
+        "postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "9pt",
+          "description": "The font size for post-nominal letters. The default value is `9pt`."
         },
         "headline": {
           "$ref": "#/$defs/TypstDimension",
@@ -5937,6 +6044,11 @@
           "default": "30pt",
           "description": "The font size for the name. The default value is `30pt`."
         },
+        "postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "9pt",
+          "description": "The font size for post-nominal letters. The default value is `9pt`."
+        },
         "headline": {
           "$ref": "#/$defs/TypstDimension",
           "default": "10.5pt",
@@ -5968,6 +6080,11 @@
           "$ref": "#/$defs/TypstDimension",
           "default": "25pt",
           "description": "The font size for the name. The default value is `25pt`."
+        },
+        "postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "9pt",
+          "description": "The font size for post-nominal letters. The default value is `9pt`."
         },
         "headline": {
           "$ref": "#/$defs/TypstDimension",
@@ -6001,6 +6118,11 @@
           "default": "25pt",
           "description": "The font size for the name. The default value is `25pt`."
         },
+        "postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "9pt",
+          "description": "The font size for post-nominal letters. The default value is `9pt`."
+        },
         "headline": {
           "$ref": "#/$defs/TypstDimension",
           "default": "10pt",
@@ -6032,6 +6154,11 @@
           "$ref": "#/$defs/TypstDimension",
           "default": "32pt",
           "description": "The font size for the name. The default value is `32pt`."
+        },
+        "postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "9pt",
+          "description": "The font size for post-nominal letters. The default value is `9pt`."
         },
         "headline": {
           "$ref": "#/$defs/TypstDimension",
@@ -6065,6 +6192,11 @@
           "default": "25pt",
           "description": "The font size for the name. The default value is `25pt`."
         },
+        "postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "9pt",
+          "description": "The font size for post-nominal letters. The default value is `9pt`."
+        },
         "headline": {
           "$ref": "#/$defs/TypstDimension",
           "default": "10pt",
@@ -6096,6 +6228,11 @@
           "$ref": "#/$defs/TypstDimension",
           "default": "26pt",
           "description": "The font size for the name. The default value is `26pt`."
+        },
+        "postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "9pt",
+          "description": "The font size for post-nominal letters. The default value is `9pt`."
         },
         "headline": {
           "$ref": "#/$defs/TypstDimension",
@@ -6154,6 +6291,17 @@
           "default": "0.7cm",
           "description": "Space below your name. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.7cm`."
         },
+        "space_below_postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "0.3cm",
+          "description": "Space below post-nominal letters. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.3cm`."
+        },
+        "postnominals_separator": {
+          "default": " · ",
+          "description": "Character(s) to separate post-nominal items (e.g., ' · ' or ', '). The default value is `' · '`.",
+          "title": "Postnominals Separator",
+          "type": "string"
+        },
         "space_below_headline": {
           "$ref": "#/$defs/TypstDimension",
           "default": "0.7cm",
@@ -6209,6 +6357,17 @@
           "$ref": "#/$defs/TypstDimension",
           "default": "0.5cm",
           "description": "Space below your name. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.5cm`."
+        },
+        "space_below_postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "0.3cm",
+          "description": "Space below post-nominal letters. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.3cm`."
+        },
+        "postnominals_separator": {
+          "default": " · ",
+          "description": "Character(s) to separate post-nominal items (e.g., ' · ' or ', '). The default value is `' · '`.",
+          "title": "Postnominals Separator",
+          "type": "string"
         },
         "space_below_headline": {
           "$ref": "#/$defs/TypstDimension",
@@ -6266,6 +6425,17 @@
           "default": "0.7cm",
           "description": "Space below your name. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.7cm`."
         },
+        "space_below_postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "0.3cm",
+          "description": "Space below post-nominal letters. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.3cm`."
+        },
+        "postnominals_separator": {
+          "default": " · ",
+          "description": "Character(s) to separate post-nominal items (e.g., ' · ' or ', '). The default value is `' · '`.",
+          "title": "Postnominals Separator",
+          "type": "string"
+        },
         "space_below_headline": {
           "$ref": "#/$defs/TypstDimension",
           "default": "0.7cm",
@@ -6321,6 +6491,17 @@
           "$ref": "#/$defs/TypstDimension",
           "default": "0.7cm",
           "description": "Space below your name. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.7cm`."
+        },
+        "space_below_postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "0.3cm",
+          "description": "Space below post-nominal letters. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.3cm`."
+        },
+        "postnominals_separator": {
+          "default": " · ",
+          "description": "Character(s) to separate post-nominal items (e.g., ' · ' or ', '). The default value is `' · '`.",
+          "title": "Postnominals Separator",
+          "type": "string"
         },
         "space_below_headline": {
           "$ref": "#/$defs/TypstDimension",
@@ -6378,6 +6559,17 @@
           "default": "0.5cm",
           "description": "Space below your name. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.5cm`."
         },
+        "space_below_postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "0.3cm",
+          "description": "Space below post-nominal letters. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.3cm`."
+        },
+        "postnominals_separator": {
+          "default": " · ",
+          "description": "Character(s) to separate post-nominal items (e.g., ' · ' or ', '). The default value is `' · '`.",
+          "title": "Postnominals Separator",
+          "type": "string"
+        },
         "space_below_headline": {
           "$ref": "#/$defs/TypstDimension",
           "default": "0.5cm",
@@ -6433,6 +6625,17 @@
           "$ref": "#/$defs/TypstDimension",
           "default": "0.5cm",
           "description": "Space below your name. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.5cm`."
+        },
+        "space_below_postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "0.3cm",
+          "description": "Space below post-nominal letters. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.3cm`."
+        },
+        "postnominals_separator": {
+          "default": " · ",
+          "description": "Character(s) to separate post-nominal items (e.g., ' · ' or ', '). The default value is `' · '`.",
+          "title": "Postnominals Separator",
+          "type": "string"
         },
         "space_below_headline": {
           "$ref": "#/$defs/TypstDimension",
@@ -6490,6 +6693,17 @@
           "default": "0.7cm",
           "description": "Space below your name. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.7cm`."
         },
+        "space_below_postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "0.3cm",
+          "description": "Space below post-nominal letters. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.3cm`."
+        },
+        "postnominals_separator": {
+          "default": " · ",
+          "description": "Character(s) to separate post-nominal items (e.g., ' · ' or ', '). The default value is `' · '`.",
+          "title": "Postnominals Separator",
+          "type": "string"
+        },
         "space_below_headline": {
           "$ref": "#/$defs/TypstDimension",
           "default": "0.7cm",
@@ -6546,6 +6760,17 @@
           "default": "0.3cm",
           "description": "Space below your name. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.3cm`."
         },
+        "space_below_postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "0.3cm",
+          "description": "Space below post-nominal letters. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.3cm`."
+        },
+        "postnominals_separator": {
+          "default": " · ",
+          "description": "Character(s) to separate post-nominal items (e.g., ' · ' or ', '). The default value is `' · '`.",
+          "title": "Postnominals Separator",
+          "type": "string"
+        },
         "space_below_headline": {
           "$ref": "#/$defs/TypstDimension",
           "default": "0.3cm",
@@ -6601,6 +6826,17 @@
           "$ref": "#/$defs/TypstDimension",
           "default": "0.7cm",
           "description": "Space below your name. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.7cm`."
+        },
+        "space_below_postnominals": {
+          "$ref": "#/$defs/TypstDimension",
+          "default": "0.3cm",
+          "description": "Space below post-nominal letters. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `0.3cm`."
+        },
+        "postnominals_separator": {
+          "default": " · ",
+          "description": "Character(s) to separate post-nominal items (e.g., ' · ' or ', '). The default value is `' · '`.",
+          "title": "Postnominals Separator",
+          "type": "string"
         },
         "space_below_headline": {
           "$ref": "#/$defs/TypstDimension",
@@ -8054,6 +8290,12 @@
           "title": "Name",
           "type": "boolean"
         },
+        "postnominals": {
+          "default": true,
+          "description": "Whether to use small caps for post-nominal letters. The default value is `true`.",
+          "title": "Postnominals",
+          "type": "boolean"
+        },
         "headline": {
           "default": false,
           "description": "Whether to use small caps for the headline. The default value is `false`.",
@@ -8083,6 +8325,12 @@
           "default": false,
           "description": "Whether to use small caps for the name. The default value is `false`.",
           "title": "Name",
+          "type": "boolean"
+        },
+        "postnominals": {
+          "default": true,
+          "description": "Whether to use small caps for post-nominal letters. The default value is `true`.",
+          "title": "Postnominals",
           "type": "boolean"
         },
         "headline": {
@@ -8116,6 +8364,12 @@
           "title": "Name",
           "type": "boolean"
         },
+        "postnominals": {
+          "default": true,
+          "description": "Whether to use small caps for post-nominal letters. The default value is `true`.",
+          "title": "Postnominals",
+          "type": "boolean"
+        },
         "headline": {
           "default": false,
           "description": "Whether to use small caps for the headline. The default value is `false`.",
@@ -8145,6 +8399,12 @@
           "default": false,
           "description": "Whether to use small caps for the name. The default value is `false`.",
           "title": "Name",
+          "type": "boolean"
+        },
+        "postnominals": {
+          "default": true,
+          "description": "Whether to use small caps for post-nominal letters. The default value is `true`.",
+          "title": "Postnominals",
           "type": "boolean"
         },
         "headline": {

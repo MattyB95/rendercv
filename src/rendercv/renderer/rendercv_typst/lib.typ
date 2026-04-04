@@ -41,6 +41,33 @@
   }
 }
 
+#let postnominals(postnominals) = {
+  metadata("skip-content-area")
+  context {
+    let config = rendercv-config.get()
+    let typography-font-size-postnominals = config.at("typography-font-size-postnominals")
+    let typography-font-family-postnominals = config.at("typography-font-family-postnominals")
+    let typography-bold-postnominals = config.at("typography-bold-postnominals")
+    let colors-postnominals = config.at("colors-postnominals")
+    let typography-small-caps-postnominals = config.at("typography-small-caps-postnominals")
+    let header-alignment = config.at("header-alignment")
+    let header-space-below-postnominals = config.at("header-space-below-postnominals")
+    set text(
+      fill: colors-postnominals,
+      font: typography-font-family-postnominals,
+      size: typography-font-size-postnominals,
+      weight: if typography-bold-postnominals { 700 } else { 400 },
+    )
+    set align(header-alignment)
+    block(
+      if typography-small-caps-postnominals { smallcaps(postnominals) } else { postnominals },
+      width: 100%,
+      height: auto,
+    )
+    v(header-space-below-postnominals, weak: true)
+  }
+}
+
 #let connections(..connections) = {
   metadata("skip-content-area")
 
@@ -386,6 +413,7 @@
   page-show-top-note: true,
   colors-body: rgb(0, 0, 0),
   colors-name: rgb(0, 79, 144),
+  colors-postnominals: rgb(0, 79, 144),
   colors-headline: rgb(0, 79, 144),
   colors-connections: rgb(0, 79, 144),
   colors-section-titles: rgb(0, 79, 144),
@@ -397,19 +425,23 @@
   typography-date-and-location-column-alignment: right,
   typography-font-family-body: "Raleway",
   typography-font-family-name: "Raleway",
+  typography-font-family-postnominals: "Raleway",
   typography-font-family-headline: "Raleway",
   typography-font-family-connections: "Raleway",
   typography-font-family-section-titles: "Raleway",
   typography-font-size-body: 10pt,
   typography-font-size-name: 30pt,
+  typography-font-size-postnominals: 9pt,
   typography-font-size-headline: 10pt,
   typography-font-size-connections: 10pt,
   typography-font-size-section-titles: 1.4em,
   typography-small-caps-name: false,
+  typography-small-caps-postnominals: true,
   typography-small-caps-headline: false,
   typography-small-caps-connections: false,
   typography-small-caps-section-titles: false,
   typography-bold-name: false,
+  typography-bold-postnominals: false,
   typography-bold-headline: false,
   typography-bold-connections: false,
   typography-bold-section-titles: false,
@@ -418,6 +450,7 @@
   header-alignment: left,
   header-photo-width: 3.5cm,
   header-space-below-name: 0.7cm,
+  header-space-below-postnominals: 0.3cm,
   header-space-below-headline: 0.7cm,
   header-space-below-connections: 0.7cm,
   header-connections-hyperlink: true,
@@ -474,6 +507,7 @@
     // Colors
     colors-body: colors-body,
     colors-name: colors-name,
+    colors-postnominals: colors-postnominals,
     colors-headline: colors-headline,
     colors-connections: colors-connections,
     colors-section-titles: colors-section-titles,
@@ -486,19 +520,23 @@
     typography-date-and-location-column-alignment: typography-date-and-location-column-alignment,
     typography-font-family-body: typography-font-family-body,
     typography-font-family-name: typography-font-family-name,
+    typography-font-family-postnominals: typography-font-family-postnominals,
     typography-font-family-headline: typography-font-family-headline,
     typography-font-family-connections: typography-font-family-connections,
     typography-font-family-section-titles: typography-font-family-section-titles,
     typography-font-size-body: typography-font-size-body,
     typography-font-size-name: typography-font-size-name,
+    typography-font-size-postnominals: typography-font-size-postnominals,
     typography-font-size-headline: typography-font-size-headline,
     typography-font-size-connections: typography-font-size-connections,
     typography-font-size-section-titles: typography-font-size-section-titles,
     typography-small-caps-name: typography-small-caps-name,
+    typography-small-caps-postnominals: typography-small-caps-postnominals,
     typography-small-caps-headline: typography-small-caps-headline,
     typography-small-caps-connections: typography-small-caps-connections,
     typography-small-caps-section-titles: typography-small-caps-section-titles,
     typography-bold-name: typography-bold-name,
+    typography-bold-postnominals: typography-bold-postnominals,
     typography-bold-headline: typography-bold-headline,
     typography-bold-connections: typography-bold-connections,
     typography-bold-section-titles: typography-bold-section-titles,
@@ -509,6 +547,7 @@
     header-alignment: header-alignment,
     header-photo-width: header-photo-width,
     header-space-below-name: header-space-below-name,
+    header-space-below-postnominals: header-space-below-postnominals,
     header-space-below-headline: header-space-below-headline,
     header-space-below-connections: header-space-below-connections,
     header-connections-hyperlink: header-connections-hyperlink,

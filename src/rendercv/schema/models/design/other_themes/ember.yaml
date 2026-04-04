@@ -34,6 +34,7 @@ design:
   colors:
     body: rgb(35, 31, 32)
     name: rgb(155, 35, 25)
+    postnominals: rgb(90, 60, 55)
     headline: rgb(90, 60, 55)
     connections: rgb(100, 75, 68)
     section_titles: rgb(155, 35, 25)

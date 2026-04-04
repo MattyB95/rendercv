@@ -134,6 +134,7 @@ def full_rendercv_model(testdata_dir: pathlib.Path) -> RenderCVModel:
     # Build CV with all sections
     cv = Cv(
         name="John Doe",
+        postnominals=["PhD", "FRCS", "CEng"],
         headline="AI Researcher and Entrepreneur",
         location="Istanbul, Turkey",
         email="john_doe@example.com",

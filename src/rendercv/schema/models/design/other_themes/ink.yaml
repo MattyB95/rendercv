@@ -32,6 +32,7 @@ design:
       section_titles: true
   colors:
     name: rgb(42, 24, 82)
+    postnominals: rgb(42, 24, 82)
     headline: rgb(42, 24, 82)
     connections: rgb(70, 50, 110)
     section_titles: rgb(42, 24, 82)

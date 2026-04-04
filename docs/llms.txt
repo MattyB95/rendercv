@@ -86,6 +86,7 @@ The `cv.sections` field is a dictionary where keys are section titles (any strin
 ```python
 class Cv(BaseModelWithoutExtraKeys):
     name: str | None = pydantic.Field(default=None, examples=['John Doe', 'Jane Smith'])
+    postnominals: list[str] | None = pydantic.Field(default=None, examples=[['PhD'], ['MD', 'FACS'], ['BSc', 'MSc', 'PhD'], ['FRCS', 'FRCP']])
     headline: str | None = pydantic.Field(default=None, examples=['Software Engineer', 'Data Scientist', 'Product Manager'])
     location: str | None = pydantic.Field(default=None, examples=['New York, NY', 'London, UK', 'Istanbul, Türkiye'])
     email: pydantic.EmailStr | list[pydantic.EmailStr] | None = pydantic.Field(default=None, examples=['john.doe@example.com', ['john.doe.1@example.com', 'john.doe.2@example.com']])
@@ -453,6 +454,7 @@ design:
   colors:
     body: rgb(0, 0, 0)
     name: rgb(0, 79, 144)
+    postnominals: rgb(0, 79, 144)
     headline: rgb(0, 79, 144)
     connections: rgb(0, 79, 144)
     section_titles: rgb(0, 79, 144)
@@ -466,22 +468,26 @@ design:
     font_family:
       body: Source Sans 3
       name: Source Sans 3
+      postnominals: Source Sans 3
       headline: Source Sans 3
       connections: Source Sans 3
       section_titles: Source Sans 3
     font_size:
       body: 10pt
       name: 30pt
+      postnominals: 9pt
       headline: 10pt
       connections: 10pt
       section_titles: 1.4em
     small_caps:
       name: false
+      postnominals: true
       headline: false
       connections: false
       section_titles: false
     bold:
       name: true
+      postnominals: false
       headline: false
       connections: false
       section_titles: true
@@ -495,6 +501,8 @@ design:
     photo_space_left: 0.4cm
     photo_space_right: 0.4cm
     space_below_name: 0.7cm
+    space_below_postnominals: 0.3cm
+    postnominals_separator: ' · '
     space_below_headline: 0.7cm
     space_below_connections: 0.7cm
     connections:
@@ -593,6 +601,7 @@ design:
     show_top_note: false
   colors:
     name: rgb(0,0,0)
+    postnominals: rgb(0,0,0)
     headline: rgb(0,0,0)
     connections: rgb(0,0,0)
     section_titles: rgb(0,0,0)
@@ -653,6 +662,7 @@ design:
       display_urls_instead_of_usernames: true
   colors:
     name: rgb(0,0,0)
+    postnominals: rgb(0,0,0)
     connections: rgb(0,0,0)
     headline: rgb(0,0,0)
     section_titles: rgb(0,0,0)
@@ -731,6 +741,7 @@ design:
       section_titles: New Computer Modern
   colors:
     name: rgb(0,0,0)
+    postnominals: rgb(0,0,0)
     connections: rgb(0,0,0)
     section_titles: rgb(0,0,0)
     headline: rgb(0,0,0)
